@@ -2,24 +2,24 @@
   "locations": [
     {
       "damage": "",
-      "yCoord": 32.905065516999997,
-      "circuit": "960",
-      "switchplan": "",
-      "cause": "The cause of the outage is unknown and still under investigation.",
-      "community": "Sorrento/ Mira Mesa/ Scripps Ranch",
-      "customerOut": 51,
-      "plannedoutagereason": "",
-      "xCoord": -117.1734099752,
-      "district": "BC",
-      "substation": "MESA RIM",
-      "estRestTimeType": "I",
-      "startTime": "Dec 03 at 04:18 PM",
-      "calltype": "OUT",
-      "device": "F283665",
-      "jobNumber": "1329493",
-      "estRestTime": "Dec 03 at 08:00 PM",
-      "type": "unplanned",
-      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-unplanned@2x.png",
+      "yCoord": 33.101168060200003,
+      "circuit": "1117",
+      "switchplan": 369938,
+      "cause": "Upgrading the electric system in your area requires us to turn off the power. Our crews are working to safely restore your electric service by the estimated restoration time.",
+      "community": "Carlsbad/ La Costa",
+      "customerOut": 297,
+      "plannedoutagereason": "System Reliability",
+      "xCoord": -117.2502858778,
+      "district": "NC",
+      "substation": "BATIQUITOS",
+      "estRestTimeType": "F",
+      "startTime": "Dec 03 at 10:19 PM",
+      "calltype": "PLAN",
+      "device": "BQ-12KV-1117",
+      "jobNumber": "1329544",
+      "estRestTime": "Dec 04 at 06:00 AM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-active@2x.png",
       "first": true,
       "nid": 0
     },
@@ -43,7 +43,7 @@
       "estRestTime": "Dec 04 at 09:00 PM",
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-active@2x.png",
-      "first": true,
+      "first": false,
       "nid": 1
     },
     {
@@ -51,7 +51,7 @@
       "yCoord": 33.101168060200003,
       "circuit": "1117",
       "switchplan": 369938,
-      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
       "community": "Carlsbad/ La Costa",
       "customerOut": 0,
       "plannedoutagereason": "System Reliability",
@@ -189,7 +189,7 @@
       "yCoord": 32.743979680599999,
       "circuit": "162",
       "switchplan": 368946,
-      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
       "community": "Lemon Grove",
       "customerOut": 0,
       "plannedoutagereason": "New Business",
@@ -255,6 +255,29 @@
     },
     {
       "damage": "",
+      "yCoord": 33.1254800918,
+      "circuit": "183",
+      "switchplan": 367788,
+      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "community": "Escondido",
+      "customerOut": 0,
+      "plannedoutagereason": "Switch Replacement",
+      "xCoord": -117.11690575980001,
+      "district": "NE",
+      "substation": "ESCONDIDO",
+      "estRestTimeType": "F",
+      "startTime": "Dec 06 at 10:00 PM",
+      "calltype": "SWP",
+      "device": "183-530",
+      "jobNumber": "1323526",
+      "estRestTime": "Dec 07 at 05:00 AM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
+      "first": false,
+      "nid": 11
+    },
+    {
+      "damage": "",
       "yCoord": 33.1255016888,
       "circuit": "189",
       "switchplan": 370519,
@@ -274,7 +297,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 11
+      "nid": 12
     },
     {
       "damage": "",
@@ -297,7 +320,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 12
+      "nid": 13
     },
     {
       "damage": "",
@@ -320,7 +343,30 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 13
+      "nid": 14
+    },
+    {
+      "damage": "",
+      "yCoord": 32.631701417999999,
+      "circuit": "255",
+      "switchplan": 365963,
+      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "community": "W Chula Vista",
+      "customerOut": 0,
+      "plannedoutagereason": "Switch Replacement",
+      "xCoord": -117.0996618045,
+      "district": "CM",
+      "substation": "MONTGOMERY",
+      "estRestTimeType": "F",
+      "startTime": "Dec 06 at 10:00 PM",
+      "calltype": "SWP",
+      "device": "255-41",
+      "jobNumber": "1325752",
+      "estRestTime": "Dec 07 at 04:00 AM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
+      "first": false,
+      "nid": 15
     },
     {
       "damage": "",
@@ -343,30 +389,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 14
-    },
-    {
-      "damage": "",
-      "yCoord": 32.879718456399999,
-      "circuit": "271",
-      "switchplan": 371677,
-      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
-      "community": "Torrey Pines/ Sorrento Valley/ University City",
-      "customerOut": 0,
-      "plannedoutagereason": "Customer Requested",
-      "xCoord": -117.2136740956,
-      "district": "BC",
-      "substation": "GENESEE",
-      "estRestTimeType": "F",
-      "startTime": "Dec 02 at 01:30 PM",
-      "calltype": "SWP",
-      "device": "271-266",
-      "jobNumber": "1329164",
-      "estRestTime": "Dec 02 at 05:00 PM",
-      "type": "planned",
-      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
-      "first": false,
-      "nid": 15
+      "nid": 16
     },
     {
       "damage": "",
@@ -389,7 +412,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 16
+      "nid": 17
     },
     {
       "damage": "",
@@ -409,29 +432,6 @@
       "device": "F2685332",
       "jobNumber": "1327217",
       "estRestTime": "Dec 04 at 03:00 PM",
-      "type": "planned",
-      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
-      "first": false,
-      "nid": 17
-    },
-    {
-      "damage": "",
-      "yCoord": 32.6987430999,
-      "circuit": "377",
-      "switchplan": 362794,
-      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
-      "community": "Coronado/ Coronado Cays",
-      "customerOut": 0,
-      "plannedoutagereason": "System Reliability",
-      "xCoord": -117.17330683839999,
-      "district": "CM",
-      "substation": "CORONADO",
-      "estRestTimeType": "F",
-      "startTime": "Dec 03 at 10:00 PM",
-      "calltype": "SWP",
-      "device": "377-8",
-      "jobNumber": "1326336",
-      "estRestTime": "Dec 04 at 05:00 AM",
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
@@ -531,6 +531,29 @@
     },
     {
       "damage": "",
+      "yCoord": 32.799103935200002,
+      "circuit": "57",
+      "switchplan": 353813,
+      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "community": "Mission Bay/ Pacific Beach",
+      "customerOut": 0,
+      "plannedoutagereason": "Pole Replacement",
+      "xCoord": -117.2403315497,
+      "district": "BC",
+      "substation": "PACIFIC BEACH",
+      "estRestTimeType": "F",
+      "startTime": "Dec 06 at 10:00 PM",
+      "calltype": "SWP",
+      "device": "57-474",
+      "jobNumber": "1324704",
+      "estRestTime": "Dec 07 at 05:00 AM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
+      "first": false,
+      "nid": 23
+    },
+    {
+      "damage": "",
       "yCoord": 33.128794504600002,
       "circuit": "595",
       "switchplan": 369752,
@@ -550,7 +573,30 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 23
+      "nid": 24
+    },
+    {
+      "damage": "",
+      "yCoord": 32.784216817000001,
+      "circuit": "700",
+      "switchplan": 371265,
+      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "community": "Mission Valley/ Kearny Mesa/ Tierrasanta",
+      "customerOut": 0,
+      "plannedoutagereason": "Customer Requested",
+      "xCoord": -117.1375770329,
+      "district": "BC",
+      "substation": "MISSION",
+      "estRestTimeType": "F",
+      "startTime": "Dec 06 at 09:00 PM",
+      "calltype": "SWP",
+      "device": "700-28",
+      "jobNumber": "1328398",
+      "estRestTime": "Dec 07 at 05:00 AM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
+      "first": false,
+      "nid": 25
     },
     {
       "damage": "",
@@ -573,7 +619,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 24
+      "nid": 26
     },
     {
       "damage": "",
@@ -596,7 +642,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 25
+      "nid": 27
     },
     {
       "damage": "",
@@ -619,7 +665,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 26
+      "nid": 28
     },
     {
       "damage": "",
@@ -642,7 +688,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 27
+      "nid": 29
     },
     {
       "damage": "",
@@ -665,7 +711,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 28
+      "nid": 30
     },
     {
       "damage": "",
@@ -688,7 +734,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 29
+      "nid": 31
     },
     {
       "damage": "",
@@ -711,7 +757,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 30
+      "nid": 32
     },
     {
       "damage": "",
@@ -734,8 +780,8 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 31
+      "nid": 33
     }
   ],
-  "last_updated": "Dec 03 at 05:23 PM"
+  "last_updated": "Dec 04 at 05:53 AM"
 }
