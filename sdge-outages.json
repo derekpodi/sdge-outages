@@ -2,49 +2,26 @@
   "locations": [
     {
       "damage": "",
-      "yCoord": 32.8447320804,
-      "circuit": "120",
-      "switchplan": "",
-      "cause": "A vehicle has come into contact with our electric system and our crews are currently on scene making repairs.",
-      "community": "La Jolla/ La Jolla Shores/ Soledad Mountain",
-      "customerOut": 42,
-      "plannedoutagereason": "",
-      "xCoord": -117.2371596391,
-      "district": "BC",
-      "substation": "ROSE CANYON",
-      "estRestTimeType": "I",
-      "startTime": "Dec 20 at 10:11 AM",
-      "calltype": "OUT",
-      "device": "LBE.552737",
-      "jobNumber": "1333367",
-      "estRestTime": "Dec 20 at 03:00 PM",
-      "type": "unplanned",
-      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-unplanned@2x.png",
-      "first": true,
-      "nid": 0
-    },
-    {
-      "damage": "",
-      "yCoord": 32.562275348900002,
-      "circuit": "460",
-      "switchplan": 368839,
+      "yCoord": 32.712601131600003,
+      "circuit": "1438",
+      "switchplan": 371879,
       "cause": "Upgrading the electric system in your area requires us to turn off the power. Our crews are working to safely restore your electric service by the estimated restoration time.",
-      "community": "Nestor/ San Ysidro/ Otay Mesa",
-      "customerOut": 1,
-      "plannedoutagereason": "Customer Requested",
-      "xCoord": -117.02699874140001,
+      "community": "Logan Heights/ Mountain View/ Lincoln Park",
+      "customerOut": 581,
+      "plannedoutagereason": "Pole Replacement",
+      "xCoord": -117.1305649973,
       "district": "CM",
-      "substation": "SAN YSIDRO",
+      "substation": "GRANT HILL",
       "estRestTimeType": "F",
-      "startTime": "Dec 18 at 06:00 PM",
+      "startTime": "Dec 20 at 09:00 PM",
       "calltype": "PLAN",
-      "device": "460-657",
-      "jobNumber": "1333181",
-      "estRestTime": "Dec 23 at 01:00 PM",
+      "device": "F357918",
+      "jobNumber": "1333388",
+      "estRestTime": "Dec 21 at 06:00 AM",
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-active@2x.png",
       "first": true,
-      "nid": 1
+      "nid": 0
     },
     {
       "damage": "",
@@ -64,6 +41,29 @@
       "device": "470-172",
       "jobNumber": "1333249",
       "estRestTime": "Dec 20 at 04:00 PM",
+      "type": "planned",
+      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-active@2x.png",
+      "first": false,
+      "nid": 1
+    },
+    {
+      "damage": "",
+      "yCoord": 32.804134749399999,
+      "circuit": "GN1",
+      "switchplan": 366826,
+      "cause": "Upgrading the electric system in your area requires us to turn off the power. Our crews are working to safely restore your electric service by the estimated restoration time.",
+      "community": "Mission Bay/ Pacific Beach",
+      "customerOut": 101,
+      "plannedoutagereason": "Pole Replacement",
+      "xCoord": -117.2253269662,
+      "district": "BC",
+      "substation": "GARNET",
+      "estRestTimeType": "F",
+      "startTime": "Dec 20 at 10:01 PM",
+      "calltype": "PLAN",
+      "device": "LBE.70920",
+      "jobNumber": "1333393",
+      "estRestTime": "Dec 21 at 05:00 AM",
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-active@2x.png",
       "first": false,
@@ -120,7 +120,7 @@
       "yCoord": 32.712601131600003,
       "circuit": "1438",
       "switchplan": 371879,
-      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
       "community": "Logan Heights/ Mountain View/ Lincoln Park",
       "customerOut": 0,
       "plannedoutagereason": "Pole Replacement",
@@ -416,29 +416,6 @@
     },
     {
       "damage": "",
-      "yCoord": 32.562275348900002,
-      "circuit": "460",
-      "switchplan": 368839,
-      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
-      "community": "Nestor/ San Ysidro/ Otay Mesa",
-      "customerOut": 0,
-      "plannedoutagereason": "Customer Requested",
-      "xCoord": -117.02699874140001,
-      "district": "CM",
-      "substation": "SAN YSIDRO",
-      "estRestTimeType": "F",
-      "startTime": "Dec 18 at 06:00 PM",
-      "calltype": "SWP",
-      "device": "460-657",
-      "jobNumber": "1332904",
-      "estRestTime": "Dec 23 at 01:00 PM",
-      "type": "planned",
-      "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
-      "first": false,
-      "nid": 18
-    },
-    {
-      "damage": "",
       "yCoord": 32.562249859399998,
       "circuit": "461",
       "switchplan": 362322,
@@ -458,7 +435,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 19
+      "nid": 18
     },
     {
       "damage": "",
@@ -481,7 +458,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 20
+      "nid": 19
     },
     {
       "damage": "",
@@ -504,7 +481,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 21
+      "nid": 20
     },
     {
       "damage": "",
@@ -527,7 +504,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 22
+      "nid": 21
     },
     {
       "damage": "",
@@ -550,7 +527,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 23
+      "nid": 22
     },
     {
       "damage": "",
@@ -573,7 +550,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 24
+      "nid": 23
     },
     {
       "damage": "",
@@ -596,7 +573,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 25
+      "nid": 24
     },
     {
       "damage": "",
@@ -619,7 +596,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 26
+      "nid": 25
     },
     {
       "damage": "",
@@ -642,7 +619,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 27
+      "nid": 26
     },
     {
       "damage": "",
@@ -665,7 +642,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 28
+      "nid": 27
     },
     {
       "damage": "",
@@ -688,7 +665,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 29
+      "nid": 28
     },
     {
       "damage": "",
@@ -711,14 +688,14 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 30
+      "nid": 29
     },
     {
       "damage": "",
       "yCoord": 32.804134749399999,
       "circuit": "GN1",
       "switchplan": 366826,
-      "cause": "A power outage has been scheduled in your area to make required repairs to our electrical system. A notification containing detailed outage information was sent to you.",
+      "cause": "The start time for today's planned outage has been delayed, however the outage will still occur today.",
       "community": "Mission Bay/ Pacific Beach",
       "customerOut": 0,
       "plannedoutagereason": "Pole Replacement",
@@ -734,7 +711,7 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 31
+      "nid": 30
     },
     {
       "damage": "",
@@ -757,8 +734,8 @@
       "type": "planned",
       "icon_pin": "https://www.sdge.com/themes/custom/sdge//images/outage-map/icon-planned-future@2x.png",
       "first": false,
-      "nid": 32
+      "nid": 31
     }
   ],
-  "last_updated": "Dec 20 at 03:43 PM"
+  "last_updated": "Dec 20 at 10:13 PM"
 }
